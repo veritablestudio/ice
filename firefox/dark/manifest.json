@@ -1,0 +1,58 @@
+{
+  "manifest_version": 2,
+  "version": "1.0",
+  "name": "Ice Dark",
+  "description": "A calm, deep navy theme. One soft surface, icy blue text, and a little neon blue.",
+  "theme": {
+    "colors": {
+      "frame": "#0C1632",
+      "frame_inactive": "#0C1632",
+      "tab_background_text": "#8FA6D3",
+      "tab_selected": "#1B2B57",
+      "tab_text": "#DCE8FC",
+      "tab_line": "#263867",
+      "tab_loading": "#4D8BFF",
+      "tab_background_separator": "#1D2C56",
+      "toolbar": "#0C1632",
+      "toolbar_text": "#DCE8FC",
+      "bookmark_text": "#DCE8FC",
+      "icons": "#8FA6D3",
+      "icons_attention": "#4D8BFF",
+      "button_background_hover": "#16244A",
+      "button_background_active": "#1B2B57",
+      "toolbar_field": "#121F42",
+      "toolbar_field_text": "#DCE8FC",
+      "toolbar_field_border": "#1D2C56",
+      "toolbar_field_focus": "#121F42",
+      "toolbar_field_text_focus": "#DCE8FC",
+      "toolbar_field_border_focus": "#4D8BFF",
+      "toolbar_field_highlight": "#2B4C94",
+      "toolbar_field_highlight_text": "#F3F7FE",
+      "toolbar_field_separator": "#1D2C56",
+      "toolbar_top_separator": "#0C1632",
+      "toolbar_bottom_separator": "#1D2C56",
+      "toolbar_vertical_separator": "#1D2C56",
+      "popup": "#121F42",
+      "popup_text": "#DCE8FC",
+      "popup_border": "#1D2C56",
+      "popup_highlight": "#223668",
+      "popup_highlight_text": "#F3F7FE",
+      "sidebar": "#0C1632",
+      "sidebar_text": "#DCE8FC",
+      "sidebar_border": "#1D2C56",
+      "sidebar_highlight": "#1B2B57",
+      "sidebar_highlight_text": "#DCE8FC",
+      "ntp_background": "#0C1632",
+      "ntp_card_background": "#121F42",
+      "ntp_text": "#DCE8FC"
+    },
+    "properties": {
+      "color_scheme": "dark"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{537bd3e6-ab4a-4292-bbff-28720c822d4c}"
+    }
+  }
+}
