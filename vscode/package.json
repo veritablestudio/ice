@@ -1,10 +1,20 @@
 {
-  "name": "ice",
-  "displayName": "Ice",
-  "description": "A calm, icy blue light theme. One soft surface, deep navy text, and a little neon blue.",
+  "name": "ice-by-veritable",
+  "displayName": "Ice by Veritable",
+  "description": "Calm, icy blue themes, light and dark. One soft surface and a little neon blue.",
   "version": "1.0.0",
   "publisher": "veritablestudio",
   "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0C1632",
+    "theme": "dark"
+  },
+  "files": [
+    "themes",
+    "icon.png",
+    "LICENSE"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/veritablestudio/ice.git",
@@ -19,6 +29,7 @@
   "keywords": [
     "theme",
     "light",
+    "dark",
     "blue",
     "ice"
   ],
@@ -28,6 +39,11 @@
         "label": "Ice Light",
         "uiTheme": "vs",
         "path": "./themes/ice-light.json"
+      },
+      {
+        "label": "Ice Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ice-dark.json"
       }
     ]
   }

@@ -1,11 +1,10 @@
 # Ice
 
-Icy blue themes for the editor, the terminal and the browser. Light where you
-work, dark around the web.
+Icy blue themes for the editor, the terminal and the browser.
 
 | App | Theme |
 | --- | --- |
-| VS Code | Ice Light |
+| VS Code | Ice Light, Ice Dark |
 | Ghostty | Ice Light |
 | Firefox | Ice Dark |
 
@@ -20,10 +19,10 @@ Clone the repo first, then run each command from its root.
 ```sh
 cd vscode
 npx @vscode/vsce package
-code --install-extension ice-1.0.0.vsix
+code --install-extension ice-by-veritable-1.0.0.vsix
 ```
 
-Then pick **Ice Light** from `Preferences: Color Theme`.
+Then pick **Ice Light** or **Ice Dark** from `Preferences: Color Theme`.
 
 ### Ghostty
 
@@ -75,6 +74,12 @@ Firefox removes temporary add-ons when it restarts.
 | Selected tab | `#1B2B57` |
 | Text | `#DCE8FC` |
 | Quiet text | `#8FA6D3` |
+| Comments | `#6B82B5` |
+| Keywords | `#4D8BFF` |
+| Functions | `#7CCBF5` |
+| Types | `#B7A1F5` |
+| Strings | `#6FD3C0` |
+| Numbers | `#F0AE7A` |
 | Neon | `#4D8BFF` |
 
 ## License

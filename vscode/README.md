@@ -1,8 +1,10 @@
-# Ice for VS Code
+# Ice by Veritable
 
-A calm, icy blue light theme. One soft surface, deep navy text, and a little
-neon blue.
+Calm, icy blue themes, light and dark. One soft surface and a little neon blue.
 
-Pick **Ice Light** from `Preferences: Color Theme`.
+- **Ice Light**: pale ice with deep navy text
+- **Ice Dark**: deep navy with icy text
+
+Pick one from `Preferences: Color Theme`.
 
 Also for Ghostty and Firefox: [veritablestudio/ice](https://github.com/veritablestudio/ice)
