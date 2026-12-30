@@ -1,4 +1,11 @@
-# Ice
+<p align="center">
+  <br />
+  <img src=".github/logo.png" alt="ice" height="78" />
+  <br />
+  <br />
+</p>
+
+# ice
 
 Icy blue themes for the editor, the terminal and the browser.
 
